@@ -167,11 +167,12 @@ function analyze(){
  const lateScore=n=>score[n]+(boots==='Demon Boots'&&['Enchanted Talisman','Wishing Lantern'].includes(n)?2.5:0)+(boots==='Rapid Boots'&&['Blood Wings','Brute Force Breastplate'].includes(n)?1.5:0);
  const replacement=latePool.filter(n=>eligible(n,order.slice(1))).sort((x,y)=>lateScore(y)-lateScore(x))[0];
  if(bootsSold&&replacement){order.shift();order.push(replacement);}
- const talents=['agility','wilderness-blessing','impure-rage'];
- const defaults=[...talents];
+ const defaults=['agility','wilderness-blessing','impure-rage'];
+ const talents=[...defaults];
  const reasons=[];
  if(e.length>=4&&divers>=3&&burst>=2&&peel<3){
-  reasons.push('! Dive + burst kritis: pertimbangkan Firmness jika perlu, emblem utama tetap.');
+  talents[0]='firmness';
+  reasons.push('Ganti Agility ke Firmness: dive + burst kritis.');
  }
  const knownCDR=order.reduce((v,n)=>v+num(I[n]?.stats?.cooldownReductionPct),0);
  // CDR cap is a tactical display default; Talisman's cap extension is not duplicated from Core.
