@@ -1,0 +1,264 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#0c1020"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Zhuxin Lab"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png"><link rel="icon" type="image/png" href="./icon-192.png"><title>Zhuxin Lab</title><style>
+:root{color-scheme:dark;--bg:#0b1020;--card:#182238;--border:#2c3d58;--text:#f3f6fe;--muted:#a5b5cc;--blue:#9cc4ff;--gold:#f7d68d}*{box-sizing:border-box;touch-action:pan-x pan-y}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif}button,input{font:inherit}button{cursor:pointer}main{max-width:460px;padding:calc(12px + env(safe-area-inset-top, 0px)) 12px calc(40px + env(safe-area-inset-bottom, 0px));margin:auto}body:not(.ready) main{display:none}.head{display:flex;align-items:center;gap:9px;padding:4px 0 10px}.head img{width:37px;height:37px;border-radius:10px;background:#2b3956}.brand{font-size:18px;font-weight:850;letter-spacing:-.35px}.sub{color:var(--muted);font-size:10px}.ver{font-size:10px;color:#b9cfff;background:#273d5f;padding:5px 7px;margin-left:auto;border-radius:7px;white-space:nowrap}.panel{background:var(--card);border:1px solid var(--border);border-radius:13px;padding:10px;margin:0 0 9px}.top{display:flex;justify-content:space-between;margin-bottom:8px;font-weight:780}.top span,.tiny{font-size:10px;color:var(--muted)}.slots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.slots.four{grid-template-columns:repeat(4,minmax(0,1fr))}.slot{height:62px;position:relative;min-width:0;border:1px dashed #405473;border-radius:9px;background:#0f1729;color:#bacbe5;display:flex;align-items:center;justify-content:center;flex-direction:column;overflow:hidden;padding:4px;gap:2px}.slot.chosen{border-style:solid;background:#25344f;border-color:#779edb}.slot>span:last-of-type{font-size:9px;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.x{position:absolute;top:0px;right:4px;font-size:12px;color:#f4c6cf}.face{width:44px;height:44px;display:flex;align-items:center;justify-content:center;position:relative;background:#34465f;border-radius:10px;overflow:hidden;flex-shrink:0}.slot .face{width:34px;height:34px;border-radius:7px}.face.sm{height:27px;width:27px;border-radius:7px}.face img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;z-index:1}.letters{font-size:12px;font-weight:800;color:#f5d48c}.search{width:100%;background:#0d1627;border:1px solid #405373;color:#eef4ff;padding:9px;border-radius:8px;margin-top:8px;outline:none}.search:focus{border-color:var(--blue)}.matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:139px;overflow:auto;gap:5px;margin-top:6px}.suggest{min-width:0;background:#101b2e;border:1px solid #2e415d;border-radius:8px;padding:5px;display:flex;align-items:center;gap:5px;color:#edf4ff;text-align:left}.suggest>span:not(.face){min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:11px}.tier{font-size:9px;margin-left:auto;font-style:normal;color:#ffd790}.go{width:100%;border:0;background:linear-gradient(95deg,#7facff,#d4b1ff);border-radius:11px;font-size:14px;font-weight:900;color:#07152d;padding:12px 8px;margin:3px 0 9px}.itemgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0}.item{border:1px solid #344661;background:#101a2d;border-radius:10px;min-height:96px;position:relative;padding:7px 5px;text-align:center}.item.must{border-color:#dbb25f}.num{position:absolute;top:4px;left:6px;color:#b8c8da;font-size:10px}.item .face{width:51px;height:51px;margin:2px auto 5px}.item b{display:block;font-size:10px;line-height:1.2}.item small{display:block;color:var(--muted);font-size:9px;line-height:1.25;margin-top:4px}.row-title{display:flex;align-items:center;justify-content:space-between;font-size:13px}.chips{display:flex;flex-wrap:nowrap;gap:5px;margin:7px 0;max-width:100%;min-width:0;overflow-x:auto;scrollbar-width:none;touch-action:pan-x pan-y}.chips::-webkit-scrollbar{display:none}.chips>.pill{flex-shrink:0;white-space:nowrap}.pill{font-size:10px;border:1px solid #3f5574;background:#263a55;border-radius:6px;padding:3px 6px;color:#e0eaff}.micro{font-size:11px;color:#c4d3e8;line-height:1.55}.micro b{color:#eff7ff}.linkbtn{border:0;background:transparent;color:var(--blue);font-size:11px;font-weight:750}details{border-top:1px solid #31425a;margin-top:9px;padding-top:8px}summary{font-size:11px;color:#b9d7ff;font-weight:780;cursor:pointer}.why{border-bottom:1px solid #293b50;padding:6px 0;display:flex;flex-direction:column;gap:2px;font-size:11px}.why span{color:var(--muted)}.tip,.foot{font-size:10px;color:var(--muted);line-height:1.5}.foot{margin:10px 2px}.tiny-head{font-size:10px;color:var(--blue);font-weight:700;margin:8px 0 5px}.heroline{padding:7px 0;border-bottom:1px solid #2e3c52;display:grid;gap:2px;font-size:11px}.heroline>span,.heroline>small{color:var(--muted)}.heroline b small{color:#ffd790}.db-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-top:7px;max-height:187px;overflow:auto}.dbhero{background:#101b2c;color:#eaf0ff;border:1px solid #344766;border-radius:7px;display:flex;align-items:center;gap:5px;text-align:left;padding:5px;min-width:0}.dbhero>span:not(.face){overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.dbhero small{margin-left:auto;color:#ffdf9e}.profile{font-size:11px;line-height:1.5;border-radius:8px;border:1px solid #324966;background:#101a2c;padding:8px;margin-top:8px}.profile p{margin:5px 0}.empty{padding:14px 5px;text-align:center;color:var(--muted);font-size:11px}
+#boot{position:fixed;inset:0;background:var(--bg);z-index:999;display:flex;justify-content:center;align-items:center;padding:19px}body.ready #boot{display:none}.boot-card{width:min(100%,330px);background:var(--card);border:1px solid var(--border);padding:24px 17px;border-radius:17px;text-align:center;box-shadow:0 18px 50px #0005}.boot-card img{width:58px;height:58px;border-radius:13px;background:#263750;margin:0 auto 10px}.boot-card strong{display:block;font-size:19px}.boot-card p{color:var(--muted);font-size:11px;margin:10px auto}.track{background:#28364d;border-radius:20px;height:6px;overflow:hidden;margin:15px 0 7px}.bar{height:100%;width:0;background:#9bc6ff;transition:width .15s}.skip{border:0;background:#91bdfb;color:#071325;padding:10px;width:100%;border-radius:9px;font-weight:800;display:none;margin-top:12px}
+.chips .pill{flex-shrink:0;white-space:nowrap}.emblem-line{display:flex;align-items:center;gap:6px;margin:5px 0;min-width:0}.emblem-line .face{width:30px;height:30px}.emblem-text{min-width:0;flex:1}.urgent{color:var(--gold);font-weight:850}.item small{display:block;line-height:1.2}.head .sub,.head .brand{overflow:hidden;text-overflow:ellipsis}.head>div{min-width:0}.row-title button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}.spell-row{display:flex;align-items:center;gap:8px}.spell-row>div{min-width:0;flex:1}.spell-row p{margin:2px 0}.spell-row details{margin-top:4px}.patch-note{font-size:11px;color:var(--muted);margin:5px 0}
+.toggle-group{display:flex;gap:5px;align-items:center;flex-shrink:0}button,input,summary{touch-action:manipulation}button,summary{touch-action:pan-x pan-y}input{font-size:16px!important;touch-action:pan-x pan-y}html,body{touch-action:pan-x pan-y;overscroll-behavior-x:none}
+</style></head><body>
+<div id="boot" role="status"><div class="boot-card"><img src="./icon-192.png" alt="Zhuxin"><strong>Zhuxin Lab</strong><p id="bootMsg">Memuat gambar sebelum masuk...</p><div class="track"><div class="bar" id="progress"></div></div><span class="tiny" id="bootCount">Menyiapkan database…</span><button id="skip" class="skip">Masuk tanpa semua gambar</button></div></div>
+<main><header class="head"><img src="./icon-192.png" onerror="this.style.display='none'" alt="Zhuxin"><div><div class="brand">Zhuxin Lab</div><div class="sub">Sinkronisasi Core…</div></div><span class="ver">—</span></header>
+<section class="panel"><div class="top">⚔️ Musuh <span id="enemyCount">0/5</span></div><div class="slots" id="enemySlots"></div><input id="enemySearch" class="search" style="font-size:16px" placeholder="Cari hero musuh…" autocomplete="off"><div class="matches" id="enemyMatches"></div></section>
+<section class="panel"><div class="top">🛡️ Teman <span id="allyCount">0/4</span></div><div class="slots four" id="allySlots"></div><input id="allySearch" class="search" style="font-size:16px" placeholder="Cari hero teman…" autocomplete="off"><div class="matches" id="allyMatches"></div></section>
+
+<section class="panel" id="result"><div class="empty">Pilih hero musuh atau teman.</div></section>
+
+<section class="panel"><details id="deepPanel" style="border:0;margin:0;padding:0"><summary style="font-size:13px;padding:2px 0">Database hero individual</summary><input id="deepSearch" class="search" style="font-size:16px" placeholder="Cari detail hero…" autocomplete="off"><div id="deepList" class="db-list"></div><div id="deepProfile"></div></details></section>
+
+
+</main>
+<script>
+(function(){
+ const stop=e=>{if(e.cancelable)e.preventDefault()};
+ ['gesturestart','gesturechange','gestureend','dblclick'].forEach(type=>document.addEventListener(type,stop,{passive:false}));
+ document.addEventListener('touchstart',e=>{if(e.touches.length>1)stop(e)},{passive:false});
+ document.addEventListener('touchmove',e=>{if(e.touches.length>1)stop(e)},{passive:false});
+ let last=0,x=0,y=0;
+ document.addEventListener('touchend',e=>{
+  if(e.changedTouches.length!==1)return;
+  const t=e.changedTouches[0],now=Date.now(),interactive=e.target.closest?.('button,input,summary,a,label,textarea,select');
+  if(!interactive&&now-last<300&&Math.hypot(t.clientX-x,t.clientY-y)<24)stop(e);
+  last=now;x=t.clientX;y=t.clientY;
+ },{passive:false});
+ document.addEventListener('wheel',e=>{if(e.ctrlKey)stop(e)},{passive:false});
+})();
+</script>
+<script>(async function(){
+const byId=s=>document.getElementById(s);
+try{
+const MATCHUP={"Diggie":["Cleanse dan immunity tim dapat menggagalkan tangkapan.","Pancing ulti Diggie, hemat mana dan susul kontrol setelah efek habis.","Manfaatkan perlindungan Diggie untuk menjaga posisi lantern."],"Fanny":["Dive via kabel dan burst cepat sebelum stack terkumpul.","Jauhi jalur dinding, simpan ulti untuk keluar dan gunakan S2 saat ia masuk.","Tarik target ke jalur Fanny jika aman."],"Ling":["Mobilitas tinggi dan fase sulit ditargetkan.","Jaga jarak dari tembok; tunggu fase aman sebelum lanjut stack.","Tahan target untuk follow-up Ling."],"Hayabusa":["Dive dan fase tidak dapat diserang menyulitkan tangkapan.","Jangan habiskan mana pada fase sulit ditargetkan; jaga jarak dari bayangan.","Pisahkan target untuk memberi ruang Hayabusa."],"Saber":["Pick-off burst dan knockup mengancam mage.","Jangan berdiri jauh dari peel; simpan spell defensif dan Winter bila dipilih.","Tahan musuh setelah Saber mengunci target."],"Franco":["Hook dan suppression dapat memutus S2.","Jaga posisi di belakang minion/teman; Purify tidak melepas suppression.","Tarik target lain agar Franco aman melakukan pick-off."],"Kaja":["Kontrol area membatasi ruang gerak dan blink.","Jaga jarak dari zona penguncian; jangan mengandalkan immunity.","Tahan musuh yang melarikan diri dari area Kaja."],"Martis":["Immunity kontrol dan execute mengancam saat HP rendah.","Pancing fase immunity, jaga jarak dari execute dan tahan mana.","Tarik target ke jangkauan Martis tanpa mengganggu eksekusi."],"Phoveus":["Menghukum dash dan displacement dengan follow-up.","Jaga jarak dan hindari memicu lompatan saat sendirian.","Tahan musuh untuk follow-up Phoveus."],"Minsitthar":["Zona anti-dash dan tarikan membatasi escape ulti.","Jaga jarak dari area; gunakan movement speed untuk keluar jika aman.","Lempar target ke area kontrol Minsitthar."],"Khufra":["Interupsi dash dan CC menghambat reposisi.","Jangan blink ke area anti-dash; pancing engage utama dari jarak aman.","Rantai tangkapan setelah skill Khufra."],"Valir":["Knockback, slow, dan cleanse mempersulit stack.","Pancing knockback/cleanse terlebih dahulu dan gunakan sudut samping.","Lempar lawan ke area api Valir."],"Baxia":["Antiheal bawaan mengurangi pemulihan HP.","Utamakan defense dan jarak; jangan mengandalkan heal saja.","Baxia membantu menekan regen dan membuka ruang kontrol."],"Estes":["Heal tim besar memperpanjang fight.","Sebarkan antiheal dan lempar target keluar dari jangkauan heal.","Tetap di jangkauan Estes saat zoning."],"Tigreal":["Engage area dan chain CC mengancam posisi mage.","Jaga jarak dari kelompok teman, pancing engage sebelum commit.","Lempar target ke area Tigreal atau tahan sesudah CC utama."],"Atlas":["Engage dan tarikan area memaksa posisi buruk.","Jangan berkumpul rapat, jaga cooldown escape.","Tahan target setelah Atlas mengumpulkan musuh."],"Akai":["Putaran dapat mendorong keluar area atau menjepit di dinding.","Jauhi dinding dan tunggu putaran sebelum lanjut stack.","Tarik target menjauh dari jalur aman musuh setelah putaran."],"Karrie":["True damage berulang dan kiting mengancam HP.","Putus line of sight dan tahan tangkapan untuk saat ia mendekat.","Tahan tank agar Karrie bebas menyerang."],"Lesley":["Poke true damage dari luar jangkauan lantern.","Gunakan cover dan jangan mengejar terbuka.","Peel diver untuk melindungi Lesley."],"Gord":["Damage berulang dan stun menghukum posisi statis.","Bergerak di tepi zona dan cari sudut menginterupsi channel ketika aman.","Lempar musuh ke zona S2 Gord."],"Dori":["Knockback dan ring slow/stun membatasi jalur kiting.","Jaga jarak dari ring dan pancing knockback.","Lempar target ke pusat ring Dori."],"Ruby":["Tarikan dan stun berulang mengganggu channel serta memiliki sustain.","Jaga jarak, sebar antiheal, jangan masuk jangkauan tarikan.","Kelompokkan musuh ke jangkauan skill Ruby."],"Alpha":["Dive dan true damage menekan mage serta sustain.","Pancing ultimate sebelum masuk jangkauan, mundur sambil menumpuk stack.","Kelompokkan musuh ke arah damage area Alpha."],"Lunox":["Burst magic dan fase perlindungan menyulitkan CC.","Tunggu fase invulnerability habis, jaga jarak dari burst.","Tahan target saat Lunox siap menyerang."],"Melissa":["Barrier menahan pendekatan dan basic attack berulang mengikis HP.","Zoning dari luar barrier, jangan masuk jarak tembak tanpa backup.","Lempar target menjauh dari Melissa jika ia terancam."],"Harley":["Dive cepat dan burst tertunda.","Jaga jalur escape, mundur dari kartu dan prioritaskan shield jika terancam.","Tahan target agar Harley bisa follow-up."],"Natalia":["Flank dan burst dari sisi gelap map.","Jaga vision dan posisi dekat peel; simpan escape.","Tahan target agar Natalia mendapat angle aman."]};
+ const POLICY={"Clock of Destiny": {"desc": "Mana + defense"}, "Glowing Wand": {"desc": "Burn + antiheal"}, "Ice Queen Wand": {"desc": "Slow + spell vamp"}, "Rapid Boots": {"desc": "Rotasi cepat"}, "Demon Boots": {"desc": "Mana regen"}, "Arcane Boots": {"desc": "Magic PEN"}, "Warrior Boots": {"desc": "Physical defense"}, "Tough Boots": {"desc": "Magic DEF + CC"}, "Wishing Lantern": {"desc": "Anti target tebal"}, "Divine Glaive": {"desc": "Magic PEN %"}, "Genius Wand": {"desc": "Magic DEF reduction"}, "Holy Crystal": {"desc": "Magic power"}, "Enchanted Talisman": {"desc": "Mana + CDR"}, "Blood Wings": {"desc": "Shield + mobilitas"}, "Brute Force Breastplate": {"desc": "Defense + CDR"}, "Antique Cuirass": {"desc": "Anti physical skill"}, "Athena's Shield": {"desc": "Anti magic burst"}, "Radiant Armor": {"desc": "Anti magic DPS"}, "Blade Armor": {"desc": "Anti basic attack"}, "Immortality": {"desc": "Revive"}, "Guardian Helmet": {"desc": "HP + regen"}, "Winter Crown": {"desc": "Aktif manual"}};
+ const BASE='https://raw.githubusercontent.com/BellaAnasastasya/mlbb-core/main/';
+ const files=['hero','item','emblem','spell'];
+ const cacheKey='zhuxin-lab-core-bundle-v1';
+ function validate(c){
+  if(!c||files.some(k=>c[k]?.schemaVersion!==1||!c[k]?.patch||c[k].patch!==c.hero.patch))throw Error('Patch Core tidak konsisten');
+  if(!c.hero.heroes?.Zhuxin||!Object.keys(c.hero.heroes).length||!c.item.items||!c.emblem.emblems?.['basic-common']||!c.emblem.talents||!c.spell.spells)throw Error('Core tidak lengkap');
+  for(const n of Object.keys(POLICY))if(!Object.values(c.item.items).some(i=>i.name===n))throw Error('Item Core tidak ditemukan: '+n);
+  for(const n of ['firmness','agility','wilderness-blessing','tenacity','brave-smite','impure-rage'])if(!c.emblem.talents[n])throw Error('Talent Core tidak lengkap');
+  for(const n of ['flicker','purify','vengeance','sprint'])if(!c.spell.spells[n])throw Error('Spell Core tidak lengkap');
+  return c;
+ }
+ let CORE,status;
+ const bundleCache='zhuxin-lab-data-v1', bundleURL=new URL('./__core_bundle__',location.href).href;
+ try{
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),10000);
+  try{CORE=validate(Object.fromEntries(await Promise.all(files.map(async k=>{const r=await fetch(BASE+'database-'+k+'.json',{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('HTTP '+r.status);return [k,await r.json()]}))));}finally{clearTimeout(timer)}
+  status='Core online';let saved=false;
+  try{localStorage.setItem(cacheKey,JSON.stringify(CORE));saved=true}catch{}
+  try{const c=await caches.open(bundleCache);await c.put(bundleURL,new Response(JSON.stringify(CORE),{headers:{'Content-Type':'application/json'}}));saved=true}catch{}
+  if(!saved)status='Core online · cache gagal';
+ }catch(e){
+  try{CORE=validate(JSON.parse(localStorage.getItem(cacheKey)||'null'))}catch{const c=await caches.open(bundleCache),r=await c.match(bundleURL);if(!r)throw Error('Core belum tersimpan. Buka online dulu.');CORE=validate(await r.json())}
+  status='Core cached';
+ }
+ const num=v=>Number.isFinite(v)?v:0;
+ const urls=x=>Array.isArray(x?.imageUrls)?[...new Set(x.imageUrls.filter(u=>typeof u==='string'&&u.startsWith('https://')))]:[];
+ const itemUrls=x=>[...new Set(urls(x).flatMap(u=>u.includes('mlbbhub.com/images/items/')&&u.endsWith('.png')?[u.replace(/\.png$/,'.webp'),u]:[u]))];
+ const heroes=Object.entries(CORE.hero.heroes).map(([name,h])=>{
+  const m=h.mechanics||{},damage=h.damageProfile?.types||m.damage||[],cc=h.cc||[],roles=String(h.role||'unknown').toLowerCase().split(/\s*\/\s*/),burst=num(h.burst),mobility=num(h.mobility),frontline=num(h.durabilityProfile?.hp),heals=(m.healing||[]).filter(x=>x!=='antiheal_applied');
+  const teamHeal=heals.some(x=>['team_heal','ally_heal','global_heal'].includes(x)),heal=teamHeal?3:heals.length?2:0;
+  const shield=num(h.durabilityProfile?.shield),control=Math.min(3,num(h.interrupt)),physical=damage.includes('physical')?1+burst*.6+num(h.damageProfile?.basicAttackDps)*.35:0,magic=damage.includes('magic')?1+burst*.65+num(h.damageProfile?.sustainedDps)*.2:0;
+  const ranged=roles.some(x=>['marksman','mage'].includes(x)),engage=m.engage||[],kite=Math.min(3,(ranged?1.1:0)+num(h.poke)*.45+mobility*.35+(engage.some(x=>/kite|zone_denial|anti_dive/.test(x))?1:0));
+  const cleanseCC=(h.controlProfile||[]).some(x=>x.purifiable===true&&x.interruptsChannel===true),suppression=cc.includes('suppress')||cc.includes('area_lock');
+  const dashBlock=cc.includes('dash_restriction')||engage.some(x=>/dash_restriction|dash_interrupt/.test(x))||name==='Phoveus';
+  const antiheal=h.antihealProfile?.innate?1:0,trueThreat=damage.includes('true')?1:0;
+  const ccImmune=!!(h.protectionProfile?.ccImmunity||h.protectionProfile?.teamCleanse||h.protectionProfile?.cleanse||h.immunity||m.protection?.some(x=>/cc_immunity|cleanse/.test(x)));
+  const diver=num(h.access)>=2&&(roles.includes('assassin')||burst>=2||engage.some(x=>/dive|lunge|dash/.test(x)))||['Natalia','Saber','Harley','Fanny','Ling','Hayabusa','Nolan','Lancelot','Helcurt','Joy','Gusion','Aamon','Hanzo'].includes(name);
+  const custom=MATCHUP[name];
+  const threat=custom?.[0]||[h.kit,ccImmune?'Immunity/cleanse dapat menggagalkan tarikan.':null,antiheal?'Antiheal menekan pemulihan HP.':null,diver?'Ancaman dive ke backline.':null,trueThreat?'True damage tidak tertahan armor biasa.':null].filter(Boolean).join(' ');
+  const response=custom?.[1]||(suppression?'Jaga jarak dari kontrol khusus; jangan bergantung pada Purify.':ccImmune?'Tunggu immunity/cleanse habis sebelum menumpuk kontrol.':diver?'Simpan blink dan gunakan S2 untuk peel ketika lawan mendekat.':kite>=2?'Jaga jangkauan lantern dari tepi; jangan habiskan mana untuk target yang menjauh.':control>=2?'Pancing kontrol utama sebelum maju dan jaga jarak.':'Pertahankan jarak, tumpuk S2 ketika target berada dalam jangkauan dan lepaskan ketika tidak ada target.');
+  const ally=custom?.[2]||(num(h.setup)>=2?'Sambung tarikan setelah kontrol teman, jangan tumpuk CC secara sia-sia.':ranged?'Tahan diver atau lempar target ke jangkauan teman.':heal>=3?'Tetap dalam jangkauan heal saat zoning.':'Kelompokkan target untuk damage area dan jaga jalur keluar.');
+  return {...h,name,zhuxin:{name,roles,damage,cc,mobility,burst,kite,control,cleanseCC,heal,shield,frontline,setup:num(h.setup),peel:num(h.peel),antiheal,trueThreat,suppression,dashBlock,physical,magic,access:num(h.access),teamHeal,ccImmune,diver,aa:num(h.damageProfile?.basicAttackDps)>=2||damage.includes('basic_attack'),magicDPS:damage.includes('magic')&&(num(h.damageProfile?.sustainedDps)>=1.5||damage.some(x=>/multi_hit|continuous|burn/.test(x))),threat,response,ally}};
+ });
+ const DATA={patch:CORE.hero.patch,heroes,items:Object.fromEntries(Object.entries(POLICY).map(([n,v])=>{const x=Object.values(CORE.item.items).find(i=>i.name===n);return [n,{...x,...v,imgs:itemUrls(x)}]}))};
+ document.querySelector('.sub').textContent=`${heroes.length} profil · ${Object.keys(DATA.items).length} item · ${status} · 4/4`;
+ document.querySelector('.ver').textContent=DATA.patch;
+ document.querySelector('#deepPanel summary').textContent=`Database hero individual · ${heroes.length} profil`;
+const H=new Map(DATA.heroes.map(h=>[h.name,h]));
+const I=DATA.items;
+const selected={enemy:[],ally:[]};
+const iconsReady=new Map();
+const esc=(v)=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const heroUrls=name=>urls(H.get(name));
+function face(urls,name,small=false){
+ if(!urls.length)return `<span class="face"><span class="letters">${esc(name.slice(0,2))}</span></span>`;
+  const first=iconsReady.get(name)||urls[0];
+ const others=[first,...urls.filter(u=>u!==first)];
+ return `<span class="face ${small?'sm':''}"><img alt="${esc(name)}" src="${esc(others[0])}" data-next="1" data-urls="${esc(encodeURIComponent(JSON.stringify(others)))}" loading="lazy" referrerpolicy="no-referrer" onerror="retryImage(this)" /><span class="letters">${esc(name.slice(0,2).toUpperCase())}</span></span>`;
+}
+window.retryImage=img=>{
+ const candidates=JSON.parse(decodeURIComponent(img.getAttribute('data-urls')));
+ const idx=Number(img.getAttribute('data-next'));
+ if(idx<candidates.length){img.setAttribute('data-next',String(idx+1));img.src=candidates[idx];}
+ else{img.onerror=null;img.remove();}
+};
+function metaRank(h){return h.tier==='S'?0:(h.tier==='A'?1:(h.proMeta?2:3))}
+function renderTeam(t){
+ const names=selected[t],limit=t==='enemy'?5:4;
+ byId(t+'Count').textContent=`${names.length}/${limit}`;
+ byId(t+'Slots').innerHTML=Array.from({length:limit},(_,i)=>{
+  const n=names[i];return n?`<button type="button" class="slot chosen" data-remove="${i}" title="Hapus ${esc(n)}">${face(heroUrls(n),n)}<span>${esc(n)}</span><b class="x">×</b></button>`:`<span class="slot blank">+</span>`;
+ }).join('');
+ byId(t+'Slots').querySelectorAll('button[data-remove]').forEach(b=>b.onclick=()=>{
+  selected[t].splice(Number(b.dataset.remove),1); renderTeam('enemy');renderTeam('ally');bootsSold=false;winterOn=false;autoBuild();
+ });
+ const isFull=names.length>=limit;
+ byId(t+'Search').style.display=isFull?'none':'';
+ byId(t+'Matches').style.display=isFull?'none':'';
+ const q=byId(t+'Search').value.trim().toLowerCase();
+ const allow=DATA.heroes.filter(h=>h.name!=='Zhuxin'&&!selected.enemy.includes(h.name)&&!selected.ally.includes(h.name));
+ const matches=q?allow.filter(h=>h.name.toLowerCase().includes(q)).sort((a,b)=>metaRank(a)-metaRank(b)||a.name.localeCompare(b.name)).slice(0,12):[];
+ const matchDiv=byId(t+'Matches');
+ matchDiv.innerHTML=names.length>=limit?'<div class="tip">Slot penuh. Hapus hero untuk mengganti.</div>':matches.map(h=>`<button type="button" class="suggest" data-name="${esc(h.name)}">${face(heroUrls(h.name),h.name,true)}<span>${esc(h.name)}</span>${h.tier==='S'||h.tier==='A'?`<i class="tier">${h.tier}</i>`:(h.proMeta?'<i class="tier">PRO</i>':'')}</button>`).join('');
+ matchDiv.querySelectorAll('button[data-name]').forEach(b=>b.onclick=()=>{
+  names.push(b.dataset.name);byId(t+'Search').value='';renderTeam('enemy');renderTeam('ally');bootsSold=false;winterOn=false;autoBuild();
+ });
+}
+['enemy','ally'].forEach(t=>{byId(t+'Search').addEventListener('input',()=>renderTeam(t));renderTeam(t)});
+let bootsSold=false;
+let winterOn=false;
+function analyze(){
+ const e=selected.enemy.map(n=>H.get(n).zhuxin),a=selected.ally.map(n=>H.get(n).zhuxin);
+ const total=(xs,k)=>xs.reduce((s,h)=>s+(h[k]||0),0),cnt=f=>e.filter(f).length;
+ const phys=total(e,'physical'),magic=total(e,'magic'),trueD=total(e,'trueThreat'),anti=total(e,'antiheal'),sup=cnt(h=>h.suppression),dash=cnt(h=>h.dashBlock),cc=cnt(h=>h.control>=2),cleanse=cnt(h=>h.cleanseCC),kite=cnt(h=>h.kite>=1.8),burst=cnt(h=>h.burst>=2),aa=cnt(h=>h.aa||h.roles.includes('marksman')),magicDPS=cnt(h=>h.magicDPS||['Gord','Cyclops','Valir','Zhask','Lunox','Natan','Lylia',"Chang'e"].includes(h.name));
+ const pBurst=cnt(h=>h.physical>0&&h.burst>=2),mBurst=cnt(h=>h.magic>0&&h.burst>=2),tank=cnt(h=>h.frontline>=2||h.shield>=2),divers=cnt(h=>h.diver),immune=cnt(h=>h.ccImmune),close=cnt(h=>h.access>=2||h.frontline>=1.3||h.roles.includes('fighter'));
+ const sustain=total(e,'heal')+total(e,'shield')*.6,hardHeal=sustain>=4||e.some(h=>h.teamHeal||h.heal>=2&&h.frontline>=2),front=total(a,'frontline'),setup=total(a,'setup'),peel=total(a,'peel'),needsFront=a.length>=2&&front<2.5,allyCleanse=a.some(h=>h.name==='Diggie'),allyMagic=a.filter(h=>h.damage.includes('magic')).length;
+ const heavyMagic=magic>=2&&magic>phys*1.15,heavyPhys=phys>=2&&phys>magic*1.15,hardCC=cc>=3,pressure=burst>=3||divers>=2||cc>=3, manaPressure=tank>=2||close>=3||sustain>=5;
+ const boots=hardCC||mBurst>=2||heavyMagic&&divers>=1?'Tough Boots':heavyPhys&&aa>=2&&divers>=1?'Warrior Boots':manaPressure?'Demon Boots':kite>=2||divers>=1?'Rapid Boots':'Arcane Boots';
+ const score={
+ 'Wishing Lantern':5+tank*2.1+close*.35+(manaPressure?1:0),
+ 'Divine Glaive':2+tank*2.4+(allyMagic>=2?1.2:0),
+ 'Genius Wand':3+(tank<=1?2:0)+(allyMagic>=2?1.5:0),
+ 'Holy Crystal':3+(tank<=1&&!pressure?2:0),
+ 'Enchanted Talisman':2+(manaPressure?4:0)+(close>=4?2:0)-(boots==='Demon Boots'?2:0),
+ 'Blood Wings':5+divers*1.0+burst*.5+kite*.45,
+ 'Brute Force Breastplate':3+divers*1.2+cc*.5+kite*.45+(needsFront?1:0),
+ 'Antique Cuirass':1+Math.min(phys,8)*.7+pBurst*1.7+(heavyPhys?2:0),
+ "Athena's Shield":1+Math.min(magic,8)*.65+mBurst*1.8+(heavyMagic?2:0),
+ 'Radiant Armor':1+Math.min(magic,8)*.45+magicDPS*2+(heavyMagic?1.5:0),
+ 'Blade Armor':aa>=2&&heavyPhys?2+aa*2:0,
+ 'Immortality':2+divers*.8+burst*.7+sup*.7,
+ 'Guardian Helmet':1+trueD*2+(anti?-1:0)
+ };
+ if(needsFront){score['Blood Wings']+=1;score['Brute Force Breastplate']+=1;}
+ if(immune>=2){score['Wishing Lantern']+=1;score['Blood Wings']+=1;}
+ const defense=['Antique Cuirass',"Athena's Shield",'Radiant Armor','Blade Armor','Immortality','Guardian Helmet','Brute Force Breastplate'];
+ const magicDef=["Athena's Shield",'Radiant Armor'],pen=['Divine Glaive','Genius Wand'];
+ const order=[boots,'Clock of Destiny'];
+ if(hardHeal)order.push('Glowing Wand','Ice Queen Wand');else order.push('Ice Queen Wand','Glowing Wand');
+ const eligible=(n,list)=>!list.includes(n)&&(!pen.includes(n)||!list.some(i=>pen.includes(i)))&&(!magicDef.includes(n)||!list.some(i=>magicDef.includes(i))||heavyMagic&&magic>=5&&mBurst>=1&&magicDPS>=1);
+ const ranked=(list,pool=Object.keys(score))=>pool.filter(n=>eligible(n,list)).sort((x,y)=>score[y]-score[x]);
+ // Prioritize a specific defensive item only when the enemy can actually threaten the backline.
+ const d=ranked(order,defense)[0];
+ if(pressure&&score[d]>=7)order.push(d);
+ while(order.length<6){const n=ranked(order)[0];if(!n)break;order.push(n);}
+ // Winter is a manual swap, preserving slots 1–5. Sale always removes only boots.
+ if(winterOn){order[5]='Winter Crown';}
+ const latePool=Object.keys(score).filter(n=>n!=='Enchanted Talisman'||manaPressure||boots==='Demon Boots');
+ const lateScore=n=>score[n]+(boots==='Demon Boots'&&['Enchanted Talisman','Wishing Lantern'].includes(n)?2.5:0)+(boots==='Rapid Boots'&&['Blood Wings','Brute Force Breastplate'].includes(n)?1.5:0);
+ const replacement=latePool.filter(n=>eligible(n,order.slice(1))).sort((x,y)=>lateScore(y)-lateScore(x))[0];
+ if(bootsSold&&replacement){order.shift();order.push(replacement);}
+ let talent1='agility',talent2='wilderness-blessing',talent3='brave-smite';
+ const reasons=[];
+ if(divers>=3&&burst>=2){talent1='firmness';reasons.push('Firmness: tahan tekanan dive awal.');}
+ if(pressure&&setup<3&&divers>=2){talent2='tenacity';reasons.push('Tenacity: perlindungan saat HP rendah.');}
+ if(manaPressure&&(bootsSold||boots!=='Demon Boots')&&!order.includes('Enchanted Talisman')&&divers<=1){talent3='impure-rage';reasons.push('Impure Rage: bantu mana untuk fight panjang.');}
+ const talents=[talent1,talent2,talent3],defaults=['agility','wilderness-blessing','brave-smite'];
+ const knownCDR=order.reduce((v,n)=>v+num(I[n]?.stats?.cooldownReductionPct),0);
+ // CDR cap is a tactical display default; Talisman's cap extension is not duplicated from Core.
+ const cdr=knownCDR,partialCDR=order.some(n=>!Number.isFinite(I[n]?.stats?.cooldownReductionPct));
+ const manaItem=order.reduce((v,n)=>v+num(I[n]?.stats?.mana),0);
+ const spell=cleanse>=3&&!allyCleanse&&sup===0?'Purify':sup||dash>=2||divers>=3?'Flicker':divers>=2&&close>=3&&peel<3&&kite<2?'Vengeance':'Sprint';
+ const spellReason=spell==='Purify'?'Kurangi gangguan CC agar tetap bisa mengontrol.':spell==='Flicker'?'Reposisi instan saat diincar atau terkunci zona.':spell==='Vengeance'?'Redam fokus damage dari diver yang mendekat.':'Jaga jangkauan S2 sambil bergerak dan kiting.';
+ const spellTiming=spell==='Purify'?'Saat terkena CC yang dapat dibersihkan; bukan suppression atau restriksi khusus.':spell==='Flicker'?'Simpan untuk keluar dari ancaman; hindari blink masuk saat tanpa backup.':spell==='Vengeance'?'Aktifkan sebelum fokus damage masuk dan segera cari jalur keluar.':'Aktifkan saat mengejar dari jarak aman atau mundur sambil menjaga jangkauan lantern.';
+ const label=heavyMagic?'Anti magic':heavyPhys?'Anti physical':hardCC?'Heavy CC':tank>=2?'Anti frontline':'Seimbang';
+ return {order,talents,defaults,reasons,spell,spellReason,spellTiming,replacement,cdr,partialCDR,manaItem,manaPressure,phys,magic,cc,kite,burst,sustain,anti,sup,dash,trueD,hardHeal,needsFront,setup,hardCC,label,immune,divers,e,a};
+}
+function noteFor(id,r){
+ const map={'Clock of Destiny':'Fondasi mana, HP, dan defense untuk damage berulang.','Glowing Wand':'Damage burn dan anti-heal lewat skill area.','Ice Queen Wand':'Slow berulang, spell vamp dan kiting.','Demon Boots':'Dukungan mana untuk rotasi dan fight panjang.','Rapid Boots':'Mobilitas rotasi dan posisi awal; bonus dapat turun ketika bertarung.','Arcane Boots':'Magic penetration untuk tekanan damage awal.','Warrior Boots':'Physical defense awal melawan tekanan basic attack.','Tough Boots':'Magic defense dan pengurangan durasi CC yang memenuhi syarat.','Wishing Lantern':'Damage tambahan terhadap target tebal lewat hit berulang; menambah mana.','Divine Glaive':'Magic penetration saat lawan menumpuk magic defense.','Genius Wand':'Tekanan magic defense rendah–menengah, mendukung magic damage tim.','Holy Crystal':'Magic power lebih besar bila posisi aman.','Enchanted Talisman':'Penyokong mana dan cooldown S1/S3, bukan peningkat laju tick S2.','Blood Wings':'Shield dan mobilitas untuk bertahan terhadap dive.','Brute Force Breastplate':'Mobilitas dan ketahanan untuk rotasi fight.','Antique Cuirass':'Menghadapi physical skill, bukan pengurang true damage langsung.',"Athena's Shield":'Menghadapi magic burst ketika pasif siap.','Radiant Armor':'Menghadapi magic damage berulang.','Blade Armor':'Menghadapi basic attack physical/crit.','Immortality':'Kesempatan kedua ketika menjadi fokus musuh.','Guardian Helmet':'HP dan pemulihan di luar pertarungan.','Winter Crown':'Aktif manual untuk menahan momen burst; gunakan saat perlu karena membatasi aksi.'};
+ return map[id]||I[id].desc;
+}
+function tags(r){return ['CDR '+r.cdr+'%'+(r.partialCDR?'+':''),r.label,r.manaPressure?'Mana sustain':'Control',...(r.divers>=2?['Anti-dive']:[]),...(r.immune?['CC immunity']:[]),...(r.hardHeal?['Antiheal']:[]),...(r.anti?['! Antiheal musuh']:[]),...(r.sup?['Kontrol khusus']:[]),...(r.trueD>=2?['True damage']:[])];}
+function profileChip(name){
+ const h=H.get(name),x=h.zhuxin,p=h.patchChange;
+ return `<details class="heroline"><summary>${esc(name)} · ${esc(h.role)} · ${esc(x.damage.join('/'))}</summary><div class="profile"><p><b>Kit:</b> ${esc(h.kit)}</p><p><b>CC:</b> ${esc(x.cc.join(', ')||'—')} · Burst ${x.burst}/3 · Mobilitas ${x.mobility}/3</p><p><b>Ancaman:</b> ${esc(x.threat)}</p><p><b>Respons Zhuxin:</b> ${esc(x.response)}</p><p><b>Sinergi:</b> ${esc(x.ally)}</p>${p?.summary?`<p><b>Patch ${esc(p.version)} · ${esc(p.status)}:</b> ${esc(p.summary)}</p>`:''}</div></details>`;
+}
+function build(shouldScroll=false){
+ const r=analyze(),emblem=CORE.emblem.emblems['basic-common'];
+ const explain=r.order.map((id,index)=>`<div class="why"><b>${index+1}. ${esc(I[id].name)}</b><span>${esc(noteFor(id,r))}</span></div>`).join('');
+ const enemyProfiles=selected.enemy.map(profileChip).join(''),allyProfiles=selected.ally.map(profileChip).join('');
+ const synergy=[...(r.needsFront?['Frontline terbatas: jangan jadi pembuka fight tanpa backup.']:[]),...(r.sup?['Kontrol khusus: Purify bukan solusi suppression atau restriksi area.']:[]),...(r.anti?['Antiheal bawaan: utamakan shield, jarak dan reposisi.']:[]),...(r.immune?['Pancing immunity/cleanse musuh sebelum stack dan tarikan.']:[]),...r.a.map(h=>h.name+' + Zhuxin: '+h.ally)];
+ const spell=CORE.spell.spells[r.spell.toLowerCase()];
+ const talentLabel=r.talents.map((id,i)=>id!==r.defaults[i]?'<b class="urgent">! '+esc(CORE.emblem.talents[id].name)+'</b>':esc(CORE.emblem.talents[id].name)).join(' / ');
+ byId('result').innerHTML=`<div class="row-title"><b>Build Item</b><div class="toggle-group"><button id="winterToggle" class="linkbtn" type="button" aria-pressed="${winterOn}">Winter</button><button id="bootsToggle" class="linkbtn" type="button" aria-pressed="${bootsSold}" ${!r.replacement?'disabled':''}>${bootsSold?'Pakai sepatu':'Jual sepatu'}</button></div></div><div class="chips">${tags(r).map(t=>`<span class="pill">${esc(t)}</span>`).join('')}</div><div class="itemgrid">${r.order.map((id,ix)=>`<div class="item"><span class="num">${ix+1}</span>${face(I[id].imgs,I[id].name)}<b>${esc(I[id].name)}</b><small>${esc(I[id].desc)}</small></div>`).join('')}</div><div class="emblem-line">${urls(emblem).length?face(urls(emblem),emblem.name,true):''}<div class="emblem-text"><div class="micro"><b>Emblem:</b> ${esc(emblem.name)} · ${talentLabel}</div>${r.reasons.length?`<div class="tiny urgent">${esc(r.reasons.join(' '))}</div>`:''}</div></div><div class="profile spell-row">${face(urls(spell),spell.name)}<div><b>Battle Spell: ${esc(spell.name)}</b><p>${esc(r.spellReason)}</p><details><summary>Baca lengkap</summary><p>${esc(spell.effect||'Efek belum tercatat di Core.')}</p><p><b>Timing:</b> ${esc(r.spellTiming)}</p></details></div></div><details><summary>Kenapa pilih item ini?</summary>${explain}<p class="tip">Mana tambahan tercatat: +${r.manaItem}. Lepas S2 saat tidak ada target yang bisa dikontrol agar pemulihan mana berjalan. CDR terutama untuk S1/S3.${r.partialCDR?' CDR bertanda + berarti data sebagian item belum lengkap di Core.':''}</p></details><details><summary>Analisis hero (${selected.enemy.length} musuh + ${selected.ally.length} teman)</summary><div class="tiny-head">Musuh</div>${enemyProfiles||'<div class="tip">Belum ada hero.</div>'}<div class="tiny-head">Teman</div>${allyProfiles||'<div class="tip">Belum ada hero.</div>'}</details><details><summary>Sinergi & counter draft</summary>${synergy.map(x=>`<div class="why">${esc(x)}</div>`).join('')||'Belum ada interaksi khusus.'}</details>`;
+ byId('winterToggle').onclick=()=>{winterOn=!winterOn;build(false);};
+ byId('bootsToggle').onclick=()=>{bootsSold=!bootsSold;build(false);};
+ if(shouldScroll)byId('result').scrollIntoView({behavior:'smooth',block:'start'});return r;
+}
+function autoBuild(){if(!selected.enemy.length&&!selected.ally.length){bootsSold=false;winterOn=false;byId('result').innerHTML='<div class="empty">Pilih hero musuh atau teman.</div>';return;}build(false);}
+function renderDeepList(){
+ const q=byId('deepSearch').value.trim().toLowerCase();
+ byId('deepList').innerHTML=DATA.heroes.filter(h=>h.name.toLowerCase().includes(q)).map(h=>`<button class="dbhero" type="button" data-name="${esc(h.name)}">${face(heroUrls(h.name),h.name,true)}<span>${esc(h.name)}</span></button>`).join('');
+ byId('deepList').querySelectorAll('button').forEach(b=>b.onclick=()=>{byId('deepProfile').innerHTML=profileChip(b.dataset.name);byId('deepProfile').querySelector('details').open=true;});
+}
+byId('deepSearch').addEventListener('input',renderDeepList);
+let deepListReady=false;
+byId('deepPanel').addEventListener('toggle',()=>{
+ if(byId('deepPanel').open&&!deepListReady){renderDeepList();deepListReady=true;}
+});
+// Core bundle cached before boot; image preflight continues even after skip.
+(async function boot(){
+ const progress=byId('progress'),msg=byId('bootMsg'),skip=byId('skip');
+ let entered=false;
+ const enter=()=>{if(entered)return;entered=true;document.body.classList.add('ready');};
+
+  skip.onclick=enter;
+  const valid=DATA.heroes.length>0&&Object.keys(I).length===Object.keys(POLICY).length&&DATA.heroes.every(h=>h.kit&&h.role&&h.cc&&h.mechanics&&h.zhuxin?.threat&&h.zhuxin?.response&&h.zhuxin?.ally);
+  if(!valid){msg.textContent='Data hero tidak lengkap';skip.style.display='block';return;}
+  if(navigator.onLine===false){
+   enter();
+   return;
+  }
+
+ const localIcon='./icon-192.png';
+ const tasks=[['Zhuxin Lab',[localIcon]],...Object.values(I).map(v=>[v.name,v.imgs]),...DATA.heroes.map(h=>[h.name,heroUrls(h.name)]),...Object.values(CORE.spell.spells).map(x=>[x.name,urls(x)]),...Object.values(CORE.emblem.emblems).filter(x=>urls(x).length).map(x=>[x.name,urls(x)]),...Object.values(CORE.emblem.talents).filter(x=>urls(x).length).map(x=>[x.name,urls(x)])];
+ // Hold successfully decoded Image objects in memory while the tab is open.
+ // Image URL cache itself may not persist after browser restarts; HTML logic does.
+ const memoryImages=new Map();
+ let checked=0,ok=0;
+ const test=url=>new Promise(resolve=>{
+  let finished=false;const img=new Image();
+  const timer=setTimeout(()=>done(false),2200);
+  function done(success){if(finished)return;finished=true;clearTimeout(timer);img.onload=null;img.onerror=null;resolve(success?img:null)}
+  img.onload=()=>done(true);img.onerror=()=>done(false);img.referrerPolicy='no-referrer';img.src=url;
+ });
+ let next=0;
+ async function worker(){
+  while(next<tasks.length){
+   const index=next++, [name,urls]=tasks[index];let found=null;
+   for(const url of urls){found=await test(url);if(found){iconsReady.set(name,url);memoryImages.set(name,found);try{const c=await caches.open("zhuxin-lab-art-v1");if(!await c.match(url)){const res=await fetch(url,{mode:"no-cors",credentials:"omit",signal:AbortSignal.timeout(4000)});if(res.ok||res.type==="opaque")await c.put(url,res)}}catch{}break;}}
+   checked++;if(found)ok++;
+   progress.style.width=Math.round(checked/tasks.length*100)+'%';
+   byId('bootCount').textContent=`${checked}/${tasks.length} gambar dicek · ${ok} tersedia`;
+  }
+ }
+ msg.textContent='Menyiapkan database + semua gambar hero & item…';
+ setTimeout(()=>{if(!entered){skip.style.display='block';msg.textContent='Masih memuat gambar. Bisa lanjut, tetapi gambar yang belum siap mungkin kosong.'}},7500);
+ 
+  await Promise.all(Array.from({length:8},worker));
+ if(entered)return;
+ if(ok===tasks.length){msg.textContent=`Siap! ${ok} gambar dimuat.`;setTimeout(enter,450)}
+ else{msg.textContent=`${ok}/${tasks.length} gambar siap. ${tasks.length-ok} gagal dimuat; draft tetap bisa digunakan offline.`;skip.style.display='block';}
+})();;
+}catch(e){console.error(e);byId('bootMsg').textContent='Database gagal dimuat: '+e.message;byId('skip').textContent='Coba lagi';byId('skip').style.display='block';byId('skip').onclick=()=>location.reload();}
+})();
+if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1'))navigator.serviceWorker.register('./sw.js').catch(console.warn);</script></body></html>
