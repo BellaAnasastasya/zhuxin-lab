@@ -167,12 +167,12 @@ function analyze(){
  const lateScore=n=>score[n]+(boots==='Demon Boots'&&['Enchanted Talisman','Wishing Lantern'].includes(n)?2.5:0)+(boots==='Rapid Boots'&&['Blood Wings','Brute Force Breastplate'].includes(n)?1.5:0);
  const replacement=latePool.filter(n=>eligible(n,order.slice(1))).sort((x,y)=>lateScore(y)-lateScore(x))[0];
  if(bootsSold&&replacement){order.shift();order.push(replacement);}
- let talent1='agility',talent2='wilderness-blessing',talent3='brave-smite';
+ const talents=['agility','wilderness-blessing','impure-rage'];
+ const defaults=[...talents];
  const reasons=[];
- if(divers>=3&&burst>=2){talent1='firmness';reasons.push('Firmness: tahan tekanan dive awal.');}
- if(pressure&&setup<3&&divers>=2){talent2='tenacity';reasons.push('Tenacity: perlindungan saat HP rendah.');}
- if(manaPressure&&(bootsSold||boots!=='Demon Boots')&&!order.includes('Enchanted Talisman')&&divers<=1){talent3='impure-rage';reasons.push('Impure Rage: bantu mana untuk fight panjang.');}
- const talents=[talent1,talent2,talent3],defaults=['agility','wilderness-blessing','brave-smite'];
+ if(e.length>=4&&divers>=3&&burst>=2&&peel<3){
+  reasons.push('! Dive + burst kritis: pertimbangkan Firmness jika perlu, emblem utama tetap.');
+ }
  const knownCDR=order.reduce((v,n)=>v+num(I[n]?.stats?.cooldownReductionPct),0);
  // CDR cap is a tactical display default; Talisman's cap extension is not duplicated from Core.
  const cdr=knownCDR,partialCDR=order.some(n=>!Number.isFinite(I[n]?.stats?.cooldownReductionPct));
@@ -187,7 +187,7 @@ function noteFor(id,r){
  const map={'Clock of Destiny':'Fondasi mana, HP, dan defense untuk damage berulang.','Glowing Wand':'Damage burn dan anti-heal lewat skill area.','Ice Queen Wand':'Slow berulang, spell vamp dan kiting.','Demon Boots':'Dukungan mana untuk rotasi dan fight panjang.','Rapid Boots':'Mobilitas rotasi dan posisi awal; bonus dapat turun ketika bertarung.','Arcane Boots':'Magic penetration untuk tekanan damage awal.','Warrior Boots':'Physical defense awal melawan tekanan basic attack.','Tough Boots':'Magic defense dan pengurangan durasi CC yang memenuhi syarat.','Wishing Lantern':'Damage tambahan terhadap target tebal lewat hit berulang; menambah mana.','Divine Glaive':'Magic penetration saat lawan menumpuk magic defense.','Genius Wand':'Tekanan magic defense rendah–menengah, mendukung magic damage tim.','Holy Crystal':'Magic power lebih besar bila posisi aman.','Enchanted Talisman':'Penyokong mana dan cooldown S1/S3, bukan peningkat laju tick S2.','Blood Wings':'Shield dan mobilitas untuk bertahan terhadap dive.','Brute Force Breastplate':'Mobilitas dan ketahanan untuk rotasi fight.','Antique Cuirass':'Menghadapi physical skill, bukan pengurang true damage langsung.',"Athena's Shield":'Menghadapi magic burst ketika pasif siap.','Radiant Armor':'Menghadapi magic damage berulang.','Blade Armor':'Menghadapi basic attack physical/crit.','Immortality':'Kesempatan kedua ketika menjadi fokus musuh.','Guardian Helmet':'HP dan pemulihan di luar pertarungan.','Winter Crown':'Aktif manual untuk menahan momen burst; gunakan saat perlu karena membatasi aksi.'};
  return map[id]||I[id].desc;
 }
-function tags(r){return ['CDR '+r.cdr+'%'+(r.partialCDR?'+':''),r.label,r.manaPressure?'Mana sustain':'Control',...(r.divers>=2?['Anti-dive']:[]),...(r.immune?['CC immunity']:[]),...(r.hardHeal?['Antiheal']:[]),...(r.anti?['! Antiheal musuh']:[]),...(r.sup?['Kontrol khusus']:[]),...(r.trueD>=2?['True damage']:[])];}
+function tags(r){return ['CDR '+r.cdr+'%'+(r.partialCDR?'+':''),r.label,r.manaPressure?'Mana sustain':'Control',...(r.divers>=2?['Anti-dive']:[]),...(r.immune?['CC immunity']:[]),...(r.hardHeal?['Antiheal']:[]),...(r.anti?['Antiheal musuh']:[]),...(r.sup?['Kontrol khusus']:[]),...(r.trueD>=2?['True damage']:[])];}
 function profileChip(name){
  const h=H.get(name),x=h.zhuxin,p=h.patchChange;
  return `<details class="heroline"><summary>${esc(name)} · ${esc(h.role)} · ${esc(x.damage.join('/'))}</summary><div class="profile"><p><b>Kit:</b> ${esc(h.kit)}</p><p><b>CC:</b> ${esc(x.cc.join(', ')||'—')} · Burst ${x.burst}/3 · Mobilitas ${x.mobility}/3</p><p><b>Ancaman:</b> ${esc(x.threat)}</p><p><b>Respons Zhuxin:</b> ${esc(x.response)}</p><p><b>Sinergi:</b> ${esc(x.ally)}</p>${p?.summary?`<p><b>Patch ${esc(p.version)} · ${esc(p.status)}:</b> ${esc(p.summary)}</p>`:''}</div></details>`;

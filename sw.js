@@ -1,4 +1,4 @@
-const CACHE='zhuxin-lab-shell-v1';
+const CACHE='zhuxin-lab-shell-v2';
 const ART='zhuxin-lab-art-v1';
 const DATA='zhuxin-lab-data-v1';
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
